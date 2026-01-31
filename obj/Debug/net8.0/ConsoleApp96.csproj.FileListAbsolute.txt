@@ -1,0 +1,14 @@
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\bin\Debug\net8.0\ConsoleApp96.exe
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\bin\Debug\net8.0\ConsoleApp96.deps.json
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\bin\Debug\net8.0\ConsoleApp96.runtimeconfig.json
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\bin\Debug\net8.0\ConsoleApp96.dll
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\bin\Debug\net8.0\ConsoleApp96.pdb
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\obj\Debug\net8.0\ConsoleApp96.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\obj\Debug\net8.0\ConsoleApp96.AssemblyInfoInputs.cache
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\obj\Debug\net8.0\ConsoleApp96.AssemblyInfo.cs
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\obj\Debug\net8.0\ConsoleApp96.csproj.CoreCompileInputs.cache
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\obj\Debug\net8.0\ConsoleApp96.dll
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\obj\Debug\net8.0\refint\ConsoleApp96.dll
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\obj\Debug\net8.0\ConsoleApp96.pdb
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\obj\Debug\net8.0\ConsoleApp96.genruntimeconfig.cache
+C:\Users\vuqar\source\repos\ConsoleApp96\ConsoleApp96\obj\Debug\net8.0\ref\ConsoleApp96.dll
